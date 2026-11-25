@@ -4,6 +4,9 @@
 <style>
 :root{font-family:Inter,system-ui,sans-serif;color:#1c2038;background:#f6f7fc;--purple:#5a43cb;--line:#e5e6ef}*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #957cfa;outline-offset:3px}.layout{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100vh}aside{background:white;border-right:1px solid var(--line);padding:30px 20px;display:flex;flex-direction:column;gap:8px}.brand{display:flex;align-items:center;gap:12px;font-size:26px;font-weight:850;margin:0 0 36px 8px}.brand b{display:grid;place-items:center;background:var(--purple);color:white;width:41px;height:41px;border-radius:13px}.nav{border:0;text-align:left;background:white;border-radius:10px;padding:13px;color:#555971}.nav[aria-pressed=true]{background:#eeebff;color:#4e35bc;font-weight:750}.nav span{display:inline-block;width:26px}.demo{margin-top:auto;padding:13px;background:#f5f3ff;border-radius:12px;color:#534d72;font-size:14px}main{width:100%;max-width:1450px;margin:auto;padding:28px 38px 48px;align-self:start}header,.section-head,.filters,.card-top,.card-foot,.actions{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header{margin-bottom:24px}header p{margin:0;color:#575d75}.primary,.button{border-radius:10px;padding:10px 14px;font-weight:700;border:1px solid var(--line);background:white;color:#392a94}.primary{border-color:var(--purple);background:var(--purple);color:white}.hero{overflow:hidden;position:relative;background:#261963;color:white;border-radius:22px;padding:34px 34px 37px;margin-bottom:30px;isolation:isolate}.hero:after{content:'';position:absolute;z-index:-1;inset:0;background:repeating-radial-gradient(circle at 89% 65%,transparent 0 23px,#bca8ff38 24px 25px,transparent 26px 39px),linear-gradient(115deg,#24175e 42%,#654bd3);mask-image:linear-gradient(90deg,transparent,#000 65%)}.hero small{color:#d9caff;font-weight:750;font-size:14px}.hero h1{font-size:clamp(29px,4vw,51px);line-height:1.08;letter-spacing:-.04em;max-width:650px;margin:13px 0}.hero p{max-width:540px;margin:0;color:#e5ddff}.section-head{margin:0 0 14px}.section-head h2{margin:0;font-size:25px}.muted{color:#575d75}.filters{justify-content:start;margin-bottom:18px}.filters input,.filters select,form input,form select{background:white;border:1px solid #d9dbe8;border-radius:10px;padding:11px;color:#252941;min-width:0}.filters input{flex:1;min-width:180px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:14px}.card{display:flex;flex-direction:column;background:white;border:1px solid var(--line);border-radius:16px;padding:17px;min-width:0}.card h3{margin:14px 0 5px;font-size:19px;overflow-wrap:anywhere}.card p{margin:5px 0 10px;overflow-wrap:anywhere}.card-foot{margin-top:auto;border-top:1px solid var(--line);padding-top:12px}.date{background:#f2efff;color:#4832a1;padding:8px 11px;border-radius:10px;font-weight:800}.tag{background:#e9f6ef;color:#1e6246;border-radius:30px;padding:5px 9px;font-size:14px}.warn{background:#fff0d9;color:#773d00;border-radius:8px;padding:8px;font-size:14px}.empty{padding:22px;background:white;border-radius:12px}.status{min-height:24px;margin:8px 0;color:#4832a1}.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.cal b{text-align:center;padding:6px;font-size:14px}.cal button{background:white;border:1px solid var(--line);border-radius:8px;min-height:47px;color:#302553}.cal button[data-has=true]{background:#e9e2ff;font-weight:800}.cal button[aria-pressed=true]{background:var(--purple);color:white}dialog{border:0;border-radius:18px;padding:24px;width:min(94vw,530px);box-shadow:0 18px 80px #26196355}dialog::backdrop{background:#21183c80}form{display:grid;gap:12px}form label{display:grid;gap:5px}.times{display:grid;grid-template-columns:1fr 1fr;gap:10px}.actions{justify-content:end}#calendar{margin-bottom:20px}[hidden]{display:none!important}@media(max-width:760px){.layout{display:block}aside{flex-direction:row;flex-wrap:wrap;padding:12px;align-items:center;gap:4px}.brand{margin:0 10px 0 0;font-size:21px}.brand b{width:32px;height:32px}.nav{padding:9px}.nav span,.demo{display:none}main{padding:18px 14px 32px}.hero{padding:24px 19px}}
 </style>
+<style>
+.alternative{background:#eef8f2;border:1px solid #cbe7d5;border-radius:12px;padding:12px;margin:0 0 14px;color:#174d39}.alternative .primary{background:#246749;border-color:#246749}.alternative p{font-size:14px}fieldset{border:1px solid var(--line);border-radius:10px;min-width:0}fieldset label{margin-bottom:6px}
+</style>
 <div class="layout">
 <aside aria-label="Бөлімдер">
 <div class="brand"><b aria-hidden="true">О</b> Орта</div>
@@ -14,7 +17,7 @@
 </aside>
 <main>
 <header><p>Оқу орнының іс-шаралары</p><button id="newEvent" class="primary">＋ Іс-шара қосу</button></header>
-<section class="hero"><small>ОРТАҚ КҮНТІЗБЕ</small><h1>Маңызды іс-шараны өткізіп алма</h1><p>Іс-шараларды тауып, жеке жоспарыңа қос. Сабақпен немесе басқа жоспармен қабаттасатын уақытты бірден көр.</p></section>
+<section class="hero"><small>ОРТАҚ КҮНТІЗБЕ</small><h1>Маңызды іс-шараны өткізіп алма</h1><p>Іс-шараларды жеке жоспарыңа қос. Сабақпен қабаттасса, сол іс-шараның бос сеансын таңда.</p></section>
 <div class="section-head"><h2 id="heading">Алдағы іс-шаралар</h2><button id="newBusy" class="button" hidden>＋ Сабақ немесе жоспар қосу</button></div>
 <div id="calendar" hidden></div>
 <div id="filters" class="filters"><input id="search" type="search" placeholder="Іс-шара немесе оқу орнын іздеу" aria-label="Іздеу"><select id="institution" aria-label="Оқу орны"><option value="">Барлық оқу орындары</option></select><select id="category" aria-label="Санат"><option value="">Барлық санат</option></select></div>
@@ -31,6 +34,10 @@
 </div>
 <label>Күні<input name="date" type="date" required></label>
 <div class="times"><label>Басталуы<input name="start" type="time" required></label><label>Аяқталуы<input name="end" type="time" required></label></div>
+<fieldset id="alternativeFields"><legend>Басқа сеанс (міндетті емес)</legend>
+<label>Күні<input name="altDate" type="date"></label>
+<div class="times"><label>Басталуы<input name="altStart" type="time"></label><label>Аяқталуы<input name="altEnd" type="time"></label></div>
+</fieldset>
 <p id="formError" class="warn" role="alert" hidden></p>
 <div class="actions"><button type="button" class="button" id="cancel">Бас тарту</button><button class="primary">Сақтау</button></div>
 </form></dialog>
@@ -57,7 +64,22 @@ const monthFormat=new Intl.DateTimeFormat('kk-KZ',{month:'long',year:'numeric'})
 const dateLabel=date=>dateFormat.format(localDate(date));
 const order=(a,b)=>(a.date+a.start).localeCompare(b.date+b.start);
 const overlap=(a,b)=>a.id!==b.id&&a.date===b.date&&a.start<b.end&&b.start<a.end;
-const plan=()=>[...data.busy,...data.events.filter(e=>data.saved.includes(e.id))];
+function sessions(event){
+ const {date,start,end}=event;
+ const demo=localDate(date);demo.setDate(demo.getDate()+1);
+ const alternative=event.alternative??(event.id==='sample-0'?{date:dateKey(demo),start:'16:30',end:'18:00'}:null);
+ return [{date,start,end},...(alternative?[alternative]:[])].map((slot,index)=>({...event,...slot,session:index}));
+}
+const scheduled=event=>sessions(event)[data.sessions?.[event.id]??0]??sessions(event)[0];
+const plan=()=>[...data.busy,...data.events.filter(e=>data.saved.includes(e.id)).map(scheduled)];
+const future=item=>new Date(item.date+'T'+item.start).getTime()>=Date.now();
+const availableSession=(event,item,entries)=>sessions(event).filter(slot=>slot.session!==item.session&&future(slot)&&!entries.some(entry=>overlap(slot,entry))).sort(order)[0];
+function saveSession(item){
+ return commit(updated=>{
+  updated.saved=[...new Set([...updated.saved,item.id])];
+  updated.sessions={...updated.sessions,[item.id]:item.session};
+ },'Таңдалған сеанс жоспарға қосылды.');
+}
 function node(tag,content,cls){const el=document.createElement(tag);if(content!==undefined)el.textContent=content;if(cls)el.className=cls;return el}
 function button(label,handler,cls='button'){const el=node('button',label,cls);el.type='button';el.addEventListener('click',handler);return el}
 function commit(change,message){
@@ -73,10 +95,22 @@ function card(item){
  if(!busy)el.append(node('p',[item.school,item.place].filter(Boolean).join(' · '),'muted'));
  const conflicts=plan().filter(other=>overlap(item,other));
  if(conflicts.length)el.append(node('p','Уақыт қақтығысы: '+conflicts.map(e=>e.title+' ('+e.start+'–'+e.end+')').join(', '),'warn'));
+ if(!busy&&(conflicts.length||!future(item))){
+  const substitute=availableSession(data.events.find(event=>event.id===item.id),item,plan());
+  if(substitute){
+   const alternative=node('div',undefined,'alternative');
+   alternative.append(node('strong','Басқа сеанс'),node('p',dateLabel(substitute.date)+' · '+substitute.start+'–'+substitute.end+' · кестең бос'));
+   alternative.append(button(saved?'Осы сеансқа ауысу':'Бос сеансты жоспарға қосу',()=>saveSession(substitute),'primary'));
+   el.append(alternative);
+  }
+ }
  const foot=node('div',undefined,'card-foot');foot.append(node('strong',item.start+'–'+item.end));
  if(busy)foot.append(button('Алып тастау',()=>commit(d=>{d.busy=d.busy.filter(e=>e.id!==item.id)},'Жазба кестеден алынды.')));
  else {
- const toggle=button(saved?'✓ Жоспарда':'+ Жоспарға',()=>commit(d=>{d.saved=saved?d.saved.filter(id=>id!==item.id):[...d.saved,item.id]},saved?'Іс-шара жоспардан алынды.':'Іс-шара жоспарға қосылды.'));
+ const toggle=button(saved?'✓ Жоспарда':'+ Жоспарға',()=>{
+  if(!saved)return saveSession(item);
+  return commit(d=>{d.saved=d.saved.filter(id=>id!==item.id);if(d.sessions)delete d.sessions[item.id]},'Іс-шара жоспардан алынды.');
+ });
  toggle.setAttribute('aria-pressed',saved);toggle.setAttribute('aria-label',(saved?'Жоспардан алып тастау: ':'Жоспарға қосу: ')+item.title);foot.append(toggle);
  }
  el.append(foot);return el;
@@ -95,7 +129,7 @@ function calendar(){
  for(const day of ['Дс','Сс','Ср','Бс','Жм','Сб','Жс'])grid.append(node('b',day));
  const year=month.getFullYear(),m=month.getMonth(),first=new Date(year,m,1),count=new Date(year,m+1,0).getDate();
  for(let i=0;i<(first.getDay()+6)%7;i++)grid.append(node('span'));
- const dates=new Set([...data.events,...data.busy].map(x=>x.date));
+ const dates=new Set([...data.events.map(scheduled),...data.busy].map(x=>x.date));
  for(let i=1;i<=count;i++){
  const key=dateKey(new Date(year,m,i)),day=button(String(i),()=>{selected=selected===key?'':key;render()},'day');
  day.dataset.has=dates.has(key);day.setAttribute('aria-pressed',selected===key);
@@ -112,10 +146,10 @@ function render(){
  if(view==='plan')items=plan();
  else if(view==='calendar'){
  calendar();const prefix=dateKey(month).slice(0,7);
- items=[...data.events,...data.busy].filter(e=>selected?e.date===selected:e.date.startsWith(prefix));
+ items=[...data.events.map(scheduled),...data.busy].filter(e=>selected?e.date===selected:e.date.startsWith(prefix));
  }else{
  const q=byId('search').value.trim().toLocaleLowerCase('kk'),school=byId('institution').value,cat=byId('category').value;
- items=data.events.filter(e=>e.date>=dateKey()&&(!school||e.school===school)&&(!cat||e.category===cat)&&[e.title,e.school,e.place,e.category].join(' ').toLocaleLowerCase('kk').includes(q));
+ items=data.events.filter(e=>sessions(e).some(slot=>slot.date>=dateKey())&&(!school||e.school===school)&&(!cat||e.category===cat)&&[e.title,e.school,e.place,e.category].join(' ').toLocaleLowerCase('kk').includes(q)).map(scheduled);
  }
  byId('results').replaceChildren(...(items.length?items.sort(order).map(card):[node('p',view==='plan'?'Жоспар бос. Іс-шара немесе сабақ қос.':'Бұл бөлімде жазба табылмады.','empty')]));
 }
@@ -124,7 +158,7 @@ options(byId('category'),categories);for(const cat of categories)form.elements.c
 function openEditor(type){
  kind=type;form.reset();const busy=kind==='busy';
  byId('editorTitle').textContent=busy?'Сабақ немесе жоспар қосу':'Іс-шара қосу';
- byId('eventFields').hidden=busy;form.elements.school.required=!busy;
+ byId('eventFields').hidden=busy;byId('alternativeFields').hidden=busy;form.elements.school.required=!busy;
  form.elements.date.value=view==='calendar'&&selected?selected:dateKey();byId('formError').hidden=true;
  dialog.showModal();form.elements.title.focus();
 }
@@ -132,10 +166,17 @@ byId('newEvent').onclick=()=>openEditor('event');byId('newBusy').onclick=()=>ope
 form.addEventListener('submit',event=>{
  event.preventDefault();const fields=Object.fromEntries(new FormData(form));
  for(const field of ['title','school','place'])fields[field]=fields[field].trim();
- const error=fields.end<=fields.start?'Аяқталу уақыты басталу уақытынан кейін болуы керек.':!fields.title||(kind==='event'&&!fields.school)?'Атауды және қажет болса оқу орнын енгіз.':'';
+ const {altDate,altStart,altEnd,...entry}=fields;
+ const hasAlternative=kind==='event'&&Boolean(altDate||altStart||altEnd);
+ let error='';
+ if(fields.end<=fields.start)error='Аяқталу уақыты басталу уақытынан кейін болуы керек.';
+ else if(!fields.title||(kind==='event'&&!fields.school))error='Атауды және қажет болса оқу орнын енгіз.';
+ else if(hasAlternative&&(!altDate||!altStart||!altEnd||altEnd<=altStart))error='Басқа сеанстың күнін және жарамды басталу мен аяқталу уақытын енгіз.';
+ else if(hasAlternative&&altDate===entry.date&&altStart===entry.start)error='Басқа сеанс бөлек уақытта басталуы керек.';
  if(error){byId('formError').textContent=error;byId('formError').hidden=false;return}
  const id=globalThis.crypto?.randomUUID?.()??String(Date.now())+Math.random();
- if(commit(d=>d[kind==='busy'?'busy':'events'].push({...fields,id}),'Жазба сақталды.'))dialog.close();
+ if(hasAlternative)entry.alternative={date:altDate,start:altStart,end:altEnd};
+ if(commit(d=>d[kind==='busy'?'busy':'events'].push({...entry,id}),'Жазба сақталды.'))dialog.close();
  else{byId('formError').textContent='Браузер деректерді сақтай алмады.';byId('formError').hidden=false}
 });
 for(const tab of document.querySelectorAll('.nav'))tab.onclick=()=>{view=tab.dataset.view;byId('status').textContent='';render()};
